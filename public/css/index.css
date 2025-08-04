@@ -1,0 +1,14 @@
+body {
+    background: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.feedback-card {
+    max-width: 600px;
+    margin: 60px auto;
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+
+.form-label {
+    font-weight: 500;
+}
